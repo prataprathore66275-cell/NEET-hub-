@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don Bhai NEET Hub</title>
+
+<style>
+body{
+font-family:Arial;
+margin:0;
+background:#121212;
+color:white;
+}
+header{
+background:#1e88e5;
+padding:20px;
+text-align:center;
+}
+section{
+padding:20px;
+}
+.card{
+background:#1f1f1f;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+}
+button{
+padding:10px;
+cursor:pointer;
+}
+.light{
+background:white;
+color:black;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🔥 Don Bhai NEET Hub</h1>
+<button onclick="toggleTheme()">Dark/Light Mode</button>
+</header>
+
+<section>
+
+<div class="card">
+<h2>Login</h2>
+<input id="name" placeholder="Enter Name">
+<button onclick="login()">Login</button>
+<p id="user"></p>
+</div>
+
+<div class="card">
+<h2>Notes</h2>
+<ul>
+<li>Physics Formula Sheet</li>
+<li>Chemistry Reactions</li>
+<li>Biology NCERT Notes</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>PYQs</h2>
+<p>NEET 2025</p>
+<p>NEET 2024</p>
+<p>NEET 2023</p>
+</div>
+
+<div class="card">
+<h2>Mock Test</h2>
+
+<p>1. Human heart has how many chambers?</p>
+
+<button onclick="answer(4)">4</button>
+<button onclick="answer(3)">3</button>
+
+<p id="result"></p>
+<p>Score: <span id="score">0</span></p>
+
+</div>
+
+</section>
+
+<script>
+
+let marks=0;
+
+function toggleTheme(){
+document.body.classList.toggle("light");
+}
+
+function login(){
+let name=document.getElementById("name").value;
+document.getElementById("user").innerText=
+"Welcome "+name;
+}
+
+function answer(value){
+
+if(value===4){
+marks=720;
+document.getElementById("result").innerText=
+"Correct!";
+}
+else{
+marks=0;
+document.getElementById("result").innerText=
+"Wrong!";
+}
+
+document.getElementById("score").innerText=marks;
+}
+
+</script>
+
+</body>
+</html>
